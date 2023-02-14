@@ -15,8 +15,8 @@ password | VARCHAR(20) | not null | 회원 비밀번호
 name | VARCHAR(20) | not null | 회원 이름
 gender | VARCHAR(20) | not null | 회원 성별
 age | INT UNSIGED | not null | 회원 나이
-height | DOUBLE | not null | 회원 키
-weight | DOUBLE | not null | 회원 몸무게
+height | NUMBER | not null | 회원 키
+weight | NUMBER | not null | 회원 몸무게
 
 
 <!--EndFragment-->
@@ -32,7 +32,7 @@ weight | DOUBLE | not null | 회원 몸무게
 이름 | 데이터 타입 | 제약 | 관계
 -- | -- | -- | --
 date | DATE() | not null | 등록 날짜
-weight | DOUBLE | not null | 몸무게
+weight | NUMBER | not null | 몸무게
 
 
 <!--EndFragment-->
