@@ -166,9 +166,9 @@ PUT /profile/edit/?id
 # 운동기록
 
 ## <기록 조회>
-
+```
 GET /exercise
-
+```
 - Request Data
 
 ```
