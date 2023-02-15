@@ -18,6 +18,7 @@ age | INT UNSIGED | not null | 회원 나이
 height | INT UNSIGED| not null | 회원 키
 weight | INT UNSIGED| not null | 회원 몸무게
 
+- gender: female(여성), male(남성)
 
 <!--EndFragment-->
 </body>
@@ -53,6 +54,7 @@ exerName | TEXT | not null | 운동 명
 setNum | INT UNSIGNED | not null | 세트 수
 date | DATE | not null | 운동 날짜
 
+- part: 가슴, 등, 어깨, 하체, 팔 (한글로)
 
 <!--EndFragment-->
 </body>
@@ -72,6 +74,7 @@ dietName | TEXT | not null | 음식 명
 gram | INT UNSIGNED |   | 그램 수
 date | DATE | not null | 식단 날짜
 
+- time: breakfast(아침), lunch(점심), dinner(저녁)
 
 <!--EndFragment-->
 </body>
