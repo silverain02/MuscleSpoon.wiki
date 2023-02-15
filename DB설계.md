@@ -31,7 +31,7 @@ weight | INT UNSIGED| not null | 회원 몸무게
 
 이름 | 데이터 타입 | 제약 | 관계
 -- | -- | -- | --
-date | DATE() | not null | 등록 날짜
+date | DATE | not null | 등록 날짜
 weight | INT UNSIGED| not null | 몸무게
 
 
@@ -51,7 +51,7 @@ id | INT UNSIGNED | primary key | 운동 기록 고유 번호
 part | TEXT | not null | 운동 부위
 exerName | TEXT | not null | 운동 명
 setNum | INT UNSIGNED | not null | 세트 수
-date | DATE() | not null | 운동 날짜
+date | DATE | not null | 운동 날짜
 
 
 <!--EndFragment-->
@@ -70,7 +70,7 @@ id | INT UNSIGNED | primary key | 식단 기록 고유 번호
 time | VARCHER(20) | not null | 식단 시간
 dietName | TEXT | not null | 음식 명
 gram | INT UNSIGNED |   | 그램 수
-date | DATE() | not null | 식단 날짜
+date | DATE | not null | 식단 날짜
 
 
 <!--EndFragment-->
