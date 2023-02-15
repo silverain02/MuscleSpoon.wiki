@@ -54,7 +54,7 @@ exerName | TEXT | not null | 운동 명
 setNum | INT UNSIGNED | not null | 세트 수
 date | DATE | not null | 운동 날짜
 
-- part: 가슴, 등, 어깨, 하체, 팔 (한글로)
+- part: chest(가슴), back(등), shoulder(어깨), lowerBody(하체), arm(팔)
 
 <!--EndFragment-->
 </body>
